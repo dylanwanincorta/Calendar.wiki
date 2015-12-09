@@ -1,4 +1,4 @@
-* date
+* date : ex. 1/1/80
 * day_number
 * day_name
 * week_of_month
